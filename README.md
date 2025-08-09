@@ -34,7 +34,7 @@ This project demonstrates **Bayesian image denoising** in the **wavelet domain**
 
 ## ✅ Use Cases & Services
 
-This app provides a strong base to offer freelance AI/ML services on **Fiverr**, **Upwork**, or academic projects:
+This app provides a strong base to offer AI/ML services for real life applications, or academic projects:
 
 ### 🔧 Real-world Applications:
 
