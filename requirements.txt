@@ -1,0 +1,8 @@
+streamlit
+pyro-ppl
+torch
+numpy
+matplotlib
+scikit-image
+pywavelets
+
